@@ -1,0 +1,25 @@
+.body{
+  background-color: hsl(50%, 30%, 40%) lightblue;
+  margin: 0 auto;
+}
+h1{
+  color: rgb(87, 87, 134);
+  font-family: courier New;
+  font-weight: bold;
+}
+button{
+  padding: 30px;
+  background-color: white;
+  border: 1px groove darkslateblue;
+  border-radius: 7px;margin: 10px;
+  
+}
+button:hover{
+  background-color: darkblue;
+  cursor: pointer;
+  color: white;
+}
+button:active{
+  background-color: skyblue;
+  color: black;
+}
